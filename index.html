@@ -1,15 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>Celebrating Kavya | Ten Years of Friendship</title>
-  <meta name="description" content="An ultimate celestial interactive keepsake celebrating Kavya's 24th birthday and ten years of friendship.">
-  
+  <meta name="description"
+    content="An ultimate celestial interactive keepsake celebrating Kavya's 24th birthday and ten years of friendship.">
+
   <!-- Premium Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Outfit:wght@200;300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Outfit:wght@200;300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap"
+    rel="stylesheet">
 
   <style>
     :root {
@@ -22,11 +26,11 @@
       --gold-light: #fde047;
       --gold-dark: #d97706;
       --cream: #fefcf8;
-      
+
       --glass-bg: rgba(18, 9, 39, 0.45);
       --glass-border: rgba(251, 191, 36, 0.12);
       --glass-glow: 0 10px 40px 0 rgba(0, 0, 0, 0.65);
-      
+
       --font-title: 'Cinzel', serif;
       --font-body: 'Outfit', sans-serif;
       --font-serif: 'Playfair Display', serif;
@@ -67,13 +71,16 @@
     ::-webkit-scrollbar {
       width: 8px;
     }
+
     ::-webkit-scrollbar-track {
       background: rgba(18, 9, 39, 0.3);
     }
+
     ::-webkit-scrollbar-thumb {
       background: rgba(139, 92, 246, 0.25);
       border-radius: 4px;
     }
+
     ::-webkit-scrollbar-thumb:hover {
       background: rgba(139, 92, 246, 0.45);
     }
@@ -136,7 +143,9 @@
     }
 
     @keyframes spin {
-      100% { transform: rotate(360deg); }
+      100% {
+        transform: rotate(360deg);
+      }
     }
 
     /* Music Player Visuals & Playlist */
@@ -154,11 +163,11 @@
       justify-content: space-between;
       pointer-events: none;
     }
-    
+
     .nav-icon-btn.playing .music-visualizer {
       display: flex;
     }
-    
+
     .nav-icon-btn.playing .music-disk {
       opacity: 0.15;
     }
@@ -172,14 +181,34 @@
       animation: bounceBar 0.8s ease-in-out infinite alternate;
     }
 
-    .music-visualizer .bar:nth-child(1) { animation-delay: 0.1s; animation-duration: 0.7s; }
-    .music-visualizer .bar:nth-child(2) { animation-delay: 0.3s; animation-duration: 0.9s; }
-    .music-visualizer .bar:nth-child(3) { animation-delay: 0.0s; animation-duration: 0.6s; }
-    .music-visualizer .bar:nth-child(4) { animation-delay: 0.4s; animation-duration: 0.8s; }
+    .music-visualizer .bar:nth-child(1) {
+      animation-delay: 0.1s;
+      animation-duration: 0.7s;
+    }
+
+    .music-visualizer .bar:nth-child(2) {
+      animation-delay: 0.3s;
+      animation-duration: 0.9s;
+    }
+
+    .music-visualizer .bar:nth-child(3) {
+      animation-delay: 0.0s;
+      animation-duration: 0.6s;
+    }
+
+    .music-visualizer .bar:nth-child(4) {
+      animation-delay: 0.4s;
+      animation-duration: 0.8s;
+    }
 
     @keyframes bounceBar {
-      0% { transform: scaleY(0.25); }
-      100% { transform: scaleY(1); }
+      0% {
+        transform: scaleY(0.25);
+      }
+
+      100% {
+        transform: scaleY(1);
+      }
     }
 
     .playlist-dropdown {
@@ -216,7 +245,7 @@
       letter-spacing: 0.12em;
       text-transform: uppercase;
       padding: 6px 8px;
-      border-bottom: 1px solid rgba(255,255,255,0.06);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
       margin-bottom: 4px;
     }
 
@@ -292,7 +321,7 @@
       justify-content: center;
       background: radial-gradient(circle, #fde047 0%, #d97706 100%);
       border-radius: 50%;
-      box-shadow: 0 0 25px rgba(251, 191, 36, 0.5), inset 0 2px 4px rgba(255,255,255,0.4);
+      box-shadow: 0 0 25px rgba(251, 191, 36, 0.5), inset 0 2px 4px rgba(255, 255, 255, 0.4);
       animation: sealPulse 2s infinite ease-in-out;
       transition: transform 0.3s;
     }
@@ -302,8 +331,15 @@
     }
 
     @keyframes sealPulse {
-      0%, 100% { box-shadow: 0 0 15px rgba(251, 191, 36, 0.4); }
-      50% { box-shadow: 0 0 35px rgba(251, 191, 36, 0.7); }
+
+      0%,
+      100% {
+        box-shadow: 0 0 15px rgba(251, 191, 36, 0.4);
+      }
+
+      50% {
+        box-shadow: 0 0 35px rgba(251, 191, 36, 0.7);
+      }
     }
 
     .envelope-seal svg {
@@ -393,7 +429,7 @@
     .dial-val {
       width: 44px;
       height: 50px;
-      background: rgba(5,2,18,0.85);
+      background: rgba(5, 2, 18, 0.85);
       border: 1px solid var(--glass-border);
       border-radius: 8px;
       margin: 6px 0;
@@ -404,7 +440,7 @@
       font-family: var(--font-title);
       font-weight: 600;
       color: #fff;
-      box-shadow: inset 0 2px 8px rgba(0,0,0,0.8);
+      box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.8);
     }
 
     .unlock-btn {
@@ -434,9 +470,21 @@
     }
 
     @keyframes shake {
-      0%, 100% { transform: translateX(0); }
-      20%, 60% { transform: translateX(-8px); }
-      40%, 80% { transform: translateX(8px); }
+
+      0%,
+      100% {
+        transform: translateX(0);
+      }
+
+      20%,
+      60% {
+        transform: translateX(-8px);
+      }
+
+      40%,
+      80% {
+        transform: translateX(8px);
+      }
     }
 
     /* Main Container */
@@ -609,8 +657,17 @@
     }
 
     @keyframes pulseStar {
-      0%, 100% { transform: scale(0.9); opacity: 0.6; }
-      50% { transform: scale(1.15); opacity: 1; }
+
+      0%,
+      100% {
+        transform: scale(0.9);
+        opacity: 0.6;
+      }
+
+      50% {
+        transform: scale(1.15);
+        opacity: 1;
+      }
     }
 
     /* Grids */
@@ -714,7 +771,8 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      overflow: visible !important; /* Ensure flipping pages are not clipped by glass card bounds */
+      overflow: visible !important;
+      /* Ensure flipping pages are not clipped by glass card bounds */
     }
 
     .book-title {
@@ -746,17 +804,22 @@
         width: 150px;
         height: 230px;
       }
+
       .book-container.opened {
-        transform: translateX(75px); /* Translate by half width (75px) to center the open pages */
+        transform: translateX(75px);
+        /* Translate by half width (75px) to center the open pages */
       }
+
       .book-chapter-desc {
         font-size: 0.74rem;
         line-height: 1.45;
       }
+
       .book-chapter-title {
         font-size: 0.74rem;
         margin-bottom: 6px;
       }
+
       .page-face {
         padding: 12px 10px;
       }
@@ -789,7 +852,7 @@
       border-radius: 12px;
       border: 1px solid rgba(251, 191, 36, 0.25);
       padding: clamp(16px, 5vw, 24px) clamp(12px, 4vw, 20px);
-      box-shadow: 0 12px 28px rgba(0,0,0,0.6);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.6);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -911,8 +974,15 @@
     }
 
     @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: translateY(0); }
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
 
     /* TAB 1: Cake */
@@ -948,7 +1018,7 @@
       height: 18px;
       background: linear-gradient(to bottom, #d97706, #fbbf24, #b45309);
       border-radius: 50%;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6), inset 0 2px 4px rgba(255,255,255,0.4);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6), inset 0 2px 4px rgba(255, 255, 255, 0.4);
       z-index: 1;
       position: absolute;
       bottom: -6px;
@@ -974,7 +1044,8 @@
     .bottom-tier .tier-top {
       width: 200px;
       height: 30px;
-      background: #4c1d95; /* Rich purple cream */
+      background: #4c1d95;
+      /* Rich purple cream */
       background-image: radial-gradient(circle at center, #6d28d9, #4c1d95);
       border-radius: 50%;
       position: absolute;
@@ -987,7 +1058,8 @@
       width: 200px;
       height: 70px;
       background: linear-gradient(to right, #1e1b4b 0%, #311042 30%, #4d1854 50%, #311042 70%, #1e1b4b 100%);
-      border-radius: 0 0 100px 100px / 0 0 30px 30px; /* matches top ellipse curve */
+      border-radius: 0 0 100px 100px / 0 0 30px 30px;
+      /* matches top ellipse curve */
       position: absolute;
       bottom: 0;
       z-index: 3;
@@ -1000,7 +1072,8 @@
       height: 55px;
       z-index: 5;
       position: absolute;
-      bottom: 66px; /* Sits on bottom tier top ellipse */
+      bottom: 66px;
+      /* Sits on bottom tier top ellipse */
     }
 
     .top-tier .tier-top {
@@ -1045,13 +1118,28 @@
       background: var(--gold);
       background-image: linear-gradient(to bottom, var(--gold-light), var(--gold-dark));
       border-radius: 0 0 10px 10px;
-      box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
     }
 
-    .drip:nth-child(2) { height: 26px; width: 14px; }
-    .drip:nth-child(3) { height: 14px; width: 10px; }
-    .drip:nth-child(4) { height: 22px; width: 13px; }
-    .drip:nth-child(5) { height: 16px; width: 11px; }
+    .drip:nth-child(2) {
+      height: 26px;
+      width: 14px;
+    }
+
+    .drip:nth-child(3) {
+      height: 14px;
+      width: 10px;
+    }
+
+    .drip:nth-child(4) {
+      height: 22px;
+      width: 13px;
+    }
+
+    .drip:nth-child(5) {
+      height: 16px;
+      width: 11px;
+    }
 
     /* Sprinkles / Stars */
     .sprinkles {
@@ -1068,12 +1156,34 @@
       animation: floatSpark 2.5s infinite alternate ease-in-out;
     }
 
-    .bottom-tier .sprinkle:nth-child(1) { left: 30px; top: 25px; animation-delay: 0.2s; }
-    .bottom-tier .sprinkle:nth-child(2) { right: 40px; top: 15px; animation-delay: 0.6s; }
-    .bottom-tier .sprinkle:nth-child(3) { left: 95px; top: 40px; }
+    .bottom-tier .sprinkle:nth-child(1) {
+      left: 30px;
+      top: 25px;
+      animation-delay: 0.2s;
+    }
 
-    .top-tier .sprinkle:nth-child(1) { left: 25px; top: 20px; animation-delay: 0.4s; }
-    .top-tier .sprinkle:nth-child(2) { right: 30px; top: 25px; animation-delay: 0.8s; }
+    .bottom-tier .sprinkle:nth-child(2) {
+      right: 40px;
+      top: 15px;
+      animation-delay: 0.6s;
+    }
+
+    .bottom-tier .sprinkle:nth-child(3) {
+      left: 95px;
+      top: 40px;
+    }
+
+    .top-tier .sprinkle:nth-child(1) {
+      left: 25px;
+      top: 20px;
+      animation-delay: 0.4s;
+    }
+
+    .top-tier .sprinkle:nth-child(2) {
+      right: 30px;
+      top: 25px;
+      animation-delay: 0.8s;
+    }
 
     /* Candles standing on the top tier in a realistic 3D curve layout */
     .candles-container {
@@ -1091,17 +1201,15 @@
     .candle {
       width: 8px;
       height: 40px;
-      background: repeating-linear-gradient(
-        45deg,
-        var(--neon-pink),
-        var(--neon-pink) 5px,
-        #ffffff 5px,
-        #ffffff 10px
-      );
+      background: repeating-linear-gradient(45deg,
+          var(--neon-pink),
+          var(--neon-pink) 5px,
+          #ffffff 5px,
+          #ffffff 10px);
       border-radius: 2px;
       position: relative;
       cursor: pointer;
-      box-shadow: 0 2px 4px rgba(0,0,0,0.5);
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
       transition: transform 0.2s;
     }
 
@@ -1146,8 +1254,13 @@
     }
 
     @keyframes flicker {
-      0% { transform: scale(1) rotate(-1deg); }
-      100% { transform: scale(1.15) rotate(1deg); }
+      0% {
+        transform: scale(1) rotate(-1deg);
+      }
+
+      100% {
+        transform: scale(1.15) rotate(1deg);
+      }
     }
 
     .candle.blown .flame {
@@ -1162,7 +1275,7 @@
       left: 2px;
       width: 4px;
       height: 12px;
-      background: rgba(255,255,255,0.45);
+      background: rgba(255, 255, 255, 0.45);
       border-radius: 50%;
       filter: blur(1.5px);
       opacity: 0;
@@ -1249,7 +1362,7 @@
       font-family: var(--font-title);
       letter-spacing: 0.1em;
       color: var(--text-secondary);
-      background: rgba(5,2,18,0.75);
+      background: rgba(5, 2, 18, 0.75);
       border: 0.5px solid var(--glass-border);
       padding: 2px 5px;
       border-radius: 4px;
@@ -1309,7 +1422,8 @@
       transform: rotateY(180deg);
     }
 
-    .card-front, .card-back {
+    .card-front,
+    .card-back {
       position: absolute;
       width: 100%;
       height: 100%;
@@ -1496,13 +1610,13 @@
     .memory-frame.has-img .memory-caption {
       color: var(--cream);
       font-size: 0.9rem;
-      text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
       font-weight: 500;
     }
 
     .memory-frame.has-img .memory-year {
       opacity: 0.9;
-      text-shadow: 0 1px 2px rgba(0,0,0,0.8);
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
     }
 
     .memories-action-row {
@@ -1576,7 +1690,7 @@
       border-radius: 28px 28px 40px 40px;
       margin: -3px auto 0;
       position: relative;
-      box-shadow: inset 0 0 20px rgba(251, 191, 36, 0.25), 0 8px 32px rgba(0,0,0,0.5);
+      box-shadow: inset 0 0 20px rgba(251, 191, 36, 0.25), 0 8px 32px rgba(0, 0, 0, 0.5);
       overflow: hidden;
     }
 
@@ -1586,7 +1700,8 @@
       background: radial-gradient(circle at 50% 60%, rgba(251, 191, 36, 0.2), transparent 60%);
     }
 
-    .jar-stars::before, .jar-stars::after {
+    .jar-stars::before,
+    .jar-stars::after {
       content: '✦';
       position: absolute;
       color: var(--gold-light);
@@ -1595,12 +1710,28 @@
       text-shadow: 0 0 8px var(--gold);
     }
 
-    .jar-stars::before { top: 35px; left: 26px; animation-duration: 3s; }
-    .jar-stars::after { top: 75px; right: 22px; animation-duration: 2.2s; }
+    .jar-stars::before {
+      top: 35px;
+      left: 26px;
+      animation-duration: 3s;
+    }
+
+    .jar-stars::after {
+      top: 75px;
+      right: 22px;
+      animation-duration: 2.2s;
+    }
 
     @keyframes floatSpark {
-      0% { transform: translateY(0) scale(0.8) rotate(0deg); opacity: 0.4; }
-      100% { transform: translateY(-16px) scale(1.1) rotate(15deg); opacity: 0.9; }
+      0% {
+        transform: translateY(0) scale(0.8) rotate(0deg);
+        opacity: 0.4;
+      }
+
+      100% {
+        transform: translateY(-16px) scale(1.1) rotate(15deg);
+        opacity: 0.9;
+      }
     }
 
     .jar-glow {
@@ -1614,8 +1745,15 @@
     }
 
     @keyframes pulseGlow {
-      0% { transform: scale(0.9); opacity: 0.5; }
-      100% { transform: scale(1.1); opacity: 0.9; }
+      0% {
+        transform: scale(0.9);
+        opacity: 0.5;
+      }
+
+      100% {
+        transform: scale(1.1);
+        opacity: 0.9;
+      }
     }
 
     .jar-label {
@@ -1637,8 +1775,8 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 0 15px rgba(255,255,255,0.2);
-      border: 1px solid rgba(255,255,255,0.3);
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
       backdrop-filter: blur(4px);
       pointer-events: all;
       animation: floatUp 8s linear forwards;
@@ -1663,7 +1801,7 @@
       font-size: 0.8rem;
       color: #fff;
       font-weight: 700;
-      text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
     }
 
     @keyframes floatUp {
@@ -1671,12 +1809,15 @@
         transform: translateY(105vh) translateX(0) scale(0.6);
         opacity: 0;
       }
+
       8% {
         opacity: 0.85;
       }
+
       92% {
         opacity: 0.85;
       }
+
       100% {
         transform: translateY(-15vh) translateX(var(--drift)) scale(1.15);
         opacity: 0;
@@ -1697,7 +1838,7 @@
       flex-direction: column;
       justify-content: space-between;
       border-radius: 12px;
-      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
       cursor: pointer;
       transition: all 0.3s ease;
       position: relative;
@@ -1713,7 +1854,7 @@
       height: 6px;
       background: var(--gold);
       border-radius: 50%;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.5);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
     }
 
     .board-card:hover {
@@ -1846,7 +1987,7 @@
     .lightbox-img-wrapper {
       width: 100%;
       aspect-ratio: 4/3;
-      background: rgba(0,0,0,0.5);
+      background: rgba(0, 0, 0, 0.5);
       border-bottom: 1px solid var(--glass-border);
       display: flex;
       align-items: center;
@@ -1940,7 +2081,7 @@
       height: 60px;
       background: linear-gradient(135deg, rgba(251, 146, 60, 0.9) 0%, rgba(234, 88, 12, 0.7) 100%);
       border-radius: 20px 20px 8px 8px;
-      box-shadow: 0 0 25px rgba(251, 146, 60, 0.6), inset 0 2px 4px rgba(255,255,255,0.3);
+      box-shadow: 0 0 25px rgba(251, 146, 60, 0.6), inset 0 2px 4px rgba(255, 255, 255, 0.3);
       z-index: 40;
       pointer-events: all;
       cursor: pointer;
@@ -1989,18 +2130,34 @@
       position: absolute;
     }
 
-    .sky-lantern .ember:nth-child(1) { animation-delay: 0.1s; animation-duration: 1.8s; left: 20%; }
-    .sky-lantern .ember:nth-child(2) { animation-delay: 0.7s; animation-duration: 2.3s; left: 50%; }
-    .sky-lantern .ember:nth-child(3) { animation-delay: 1.3s; animation-duration: 1.5s; left: 80%; }
+    .sky-lantern .ember:nth-child(1) {
+      animation-delay: 0.1s;
+      animation-duration: 1.8s;
+      left: 20%;
+    }
+
+    .sky-lantern .ember:nth-child(2) {
+      animation-delay: 0.7s;
+      animation-duration: 2.3s;
+      left: 50%;
+    }
+
+    .sky-lantern .ember:nth-child(3) {
+      animation-delay: 1.3s;
+      animation-duration: 1.5s;
+      left: 80%;
+    }
 
     @keyframes floatEmber {
       0% {
         transform: translateY(20px) scale(0.5);
         opacity: 0;
       }
+
       20% {
         opacity: 1;
       }
+
       100% {
         transform: translateY(-90px) scale(1.3);
         opacity: 0;
@@ -2012,12 +2169,15 @@
         transform: translateY(105vh) translateX(0) scale(0.65) rotate(0deg);
         opacity: 0;
       }
+
       10% {
         opacity: 0.9;
       }
+
       90% {
         opacity: 0.9;
       }
+
       100% {
         transform: translateY(-15vh) translateX(var(--drift)) scale(1.1) rotate(10deg);
         opacity: 0;
@@ -2111,9 +2271,17 @@
       transition: transform 0.2s, border-color 0.2s;
     }
 
-    .color-dot.gold { background: rgba(251, 191, 36, 0.8); }
-    .color-dot.purple { background: rgba(139, 92, 246, 0.8); }
-    .color-dot.cyan { background: rgba(6, 182, 212, 0.8); }
+    .color-dot.gold {
+      background: rgba(251, 191, 36, 0.8);
+    }
+
+    .color-dot.purple {
+      background: rgba(139, 92, 246, 0.8);
+    }
+
+    .color-dot.cyan {
+      background: rgba(6, 182, 212, 0.8);
+    }
 
     .color-dot.active {
       border-color: #fff;
@@ -2131,7 +2299,7 @@
       letter-spacing: 0.25em;
       color: var(--text-muted);
       line-height: 2;
-      border-top: 1px solid rgba(255,255,255,0.05);
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
     }
 
     /* Fix for 3D Book on Mobile */
@@ -2140,26 +2308,32 @@
         width: min(170px, 45vw) !important;
         height: 270px !important;
       }
+
       .book-container.opened {
         transform: translateX(85px) !important;
       }
+
       .book-chapter-title {
         font-size: 0.72rem !important;
         margin-bottom: 6px !important;
         line-height: 1.2 !important;
       }
+
       .book-chapter-desc {
         font-size: 0.65rem !important;
         line-height: 1.35 !important;
         overflow-y: auto !important;
         max-height: 100% !important;
       }
+
       .page-face {
         padding: 12px 10px !important;
       }
+
       .book-card {
-        padding-bottom: 50px !important; 
+        padding-bottom: 50px !important;
       }
+
       #book-hint-txt {
         margin-top: 25px !important;
         font-size: 0.75rem !important;
@@ -2167,12 +2341,152 @@
     }
 
     /* Lock content before birthday */
-    #app-content.locked > section,
-    #app-content.locked > .section-divider {
+    #app-content.locked>section,
+    #app-content.locked>.section-divider {
       display: none !important;
+    }
+
+    /* New Surprises CSS */
+    .lantern-canvas {
+      width: 100%;
+      height: 300px;
+      background: #050212;
+      border-radius: 12px;
+      cursor: pointer;
+      box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.8);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .floating-lantern {
+      position: absolute;
+      bottom: -20px;
+      color: var(--gold-light);
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 0.9rem;
+      pointer-events: none;
+      animation: floatUp 6s linear forwards;
+      text-shadow: 0 0 10px rgba(251, 191, 36, 0.8);
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) scale(0.8);
+        opacity: 0;
+      }
+
+      20% {
+        opacity: 1;
+        transform: translateY(-50px) scale(1);
+      }
+
+      80% {
+        opacity: 1;
+      }
+
+      100% {
+        transform: translateY(-350px) scale(1.2);
+        opacity: 0;
+      }
+    }
+
+    .time-capsule {
+      text-align: center;
+      padding: 30px;
+    }
+
+    .time-capsule input {
+      background: rgba(18, 9, 39, 0.8);
+      border: 1px solid var(--neon-purple);
+      color: var(--gold-light);
+      padding: 10px 15px;
+      font-size: 1.2rem;
+      border-radius: 8px;
+      text-align: center;
+      letter-spacing: 0.2em;
+      width: 150px;
+      margin-bottom: 15px;
+      outline: none;
+    }
+
+    .capsule-content {
+      display: none;
+      margin-top: 20px;
+      padding: 20px;
+      border: 1px dashed var(--gold);
+      border-radius: 12px;
+      background: rgba(251, 191, 36, 0.05);
+      animation: scaleUp 0.5s ease forwards;
+    }
+
+    .magic-8ball-container {
+      text-align: center;
+      padding: 20px;
+    }
+
+    .magic-8ball {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #4c1d95, #1e1b4b);
+      margin: 0 auto 20px;
+      box-shadow: 0 0 30px rgba(139, 92, 246, 0.4), inset -10px -10px 20px rgba(0, 0, 0, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    .magic-8ball:active {
+      transform: scale(0.95);
+    }
+
+    .magic-8ball .triangle {
+      width: 0;
+      height: 0;
+      border-left: 30px solid transparent;
+      border-right: 30px solid transparent;
+      border-top: 50px solid rgba(0, 0, 0, 0.6);
+      position: relative;
+    }
+
+    .magic-8ball .answer-text {
+      position: absolute;
+      top: -35px;
+      left: -20px;
+      width: 40px;
+      text-align: center;
+      color: var(--neon-cyan);
+      font-size: 0.6rem;
+      font-family: var(--font-body);
+      text-shadow: 0 0 5px var(--neon-cyan);
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.5s;
+    }
+
+    .magic-8ball.revealed .answer-text {
+      opacity: 1;
+    }
+
+    .magic-8ball.shaking {
+      animation: shake 0.4s ease infinite;
+    }
+
+    #fireworks-canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 9999;
     }
   </style>
 </head>
+
 <body>
 
   <!-- Parallax Background Canvas -->
@@ -2186,13 +2500,17 @@
       <!-- Main envelope cover view -->
       <div id="envelope-cover">
         <div class="envelope-seal" onclick="unlockSurprise()">
-          <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"></path>
+          <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z">
+            </path>
           </svg>
         </div>
         <h1 class="splash-title">KAVYA</h1>
         <p class="splash-subtitle">A Decade of Friendship</p>
-        <p class="splash-prompt">"A letter sealed in the cosmos, celebrating 24 orbits of a bond that feels written in the stars—ten years of a shared path, and a devotion that runs deeper than words."</p>
+        <p class="splash-prompt">"A letter sealed in the cosmos, celebrating 24 orbits of a bond that feels written in
+          the stars—ten years of a shared path, and a devotion that runs deeper than words."</p>
         <button class="unlock-btn" onclick="unlockSurprise()">Open the Keepsake</button>
       </div>
     </div>
@@ -2200,13 +2518,14 @@
 
   <!-- App Content -->
   <div id="app-content">
-    
+
     <!-- Hero Header -->
     <header class="glass-card hero-container">
       <div class="hero-badge">June 25 · 24 Years</div>
       <h1 class="hero-name">KAVYA</h1>
-      <p class="hero-desc">"For someone irreplaceable. Celebrating the light you bring to the universe, and a decade of shared steps."</p>
-      
+      <p class="hero-desc">"For someone irreplaceable. Celebrating the light you bring to the universe, and a decade of
+        shared steps."</p>
+
       <!-- Countdown Panel -->
       <div aria-label="Birthday Countdown">
         <div class="countdown-grid">
@@ -2231,9 +2550,11 @@
           </div>
         </div>
         <div class="countdown-msg" id="cdMsg">Loading cosmic alignment...</div>
-        <div id="curious-lock-msg" style="display: none; margin-top: 20px; font-style: italic; color: var(--gold-light); font-size: 1.1rem;">
+        <div id="curious-lock-msg"
+          style="display: none; margin-top: 20px; font-style: italic; color: var(--gold-light); font-size: 1.1rem;">
           ✦ The cosmos is still aligning your surprise. ✦<br>
-          <span style="font-size: 0.9rem; color: var(--text-muted);">Please return when the countdown hits zero to unlock your keepsake.</span>
+          <span style="font-size: 0.9rem; color: var(--text-muted);">Please return when the countdown hits zero to
+            unlock your keepsake.</span>
         </div>
       </div>
     </header>
@@ -2254,12 +2575,25 @@
         </div>
         <h3 class="letter-salutation">Dear Kavya,</h3>
         <div class="letter-body">
-          <p>There is a version of me — sitting in that tuition classroom in 2016, looking at you from the back row and feeling my heart race, wondering if I would ever have the courage to say hello — who would never believe that ten years later, as you turn 24, I would be writing you this letter. Back then, you were my absolute favorite mystery, and today, you are my life's most precious anchor.</p>
-          <p>I want you to know what these ten years have truly meant. Through every storm, every late-night study stress, and every transition, you have been my constant safe haven. You have this rare, quiet magic of bringing peace to my chaos. Your happiness is something I hold closer than my own, and supporting you has become the most natural, cherished part of my days.</p>
-          <p>We grew up side by side, and with every orbit around the sun, the gratitude I feel for your presence only deepens. Some connections go beyond simple friendship; they are rare, quiet promises built in the stars, lasting a lifetime.</p>
-          <p>I was too shy to speak back then, but my feelings have only grown steadier and deeper over time. I am incredibly grateful that the universe aligned our paths, and I cannot imagine my world without your light in it.</p>
-          <p>On your 24th birthday, I wish for you infinite reasons to smile, deep peace, and the absolute best of everything. I will always be right here, walking parallel to you, holding your goals and your happiness close to my heart.</p>
-          <p>Happy 24th birthday, Kavya. You make my entire journey of life beautiful, just by existing. Thank you for being my constant, my anchor, and my most cherished person.</p>
+          <p>There is a version of me — sitting in that tuition classroom in 2016, looking at you from the back row and
+            feeling my heart race, wondering if I would ever have the courage to say hello — who would never believe
+            that ten years later, as you turn 24, I would be writing you this letter. Back then, you were my absolute
+            favorite mystery, and today, you are my life's most precious anchor.</p>
+          <p>I want you to know what these ten years have truly meant. Through every storm, every late-night study
+            stress, and every transition, you have been my constant safe haven. You have this rare, quiet magic of
+            bringing peace to my chaos. Your happiness is something I hold closer than my own, and supporting you has
+            become the most natural, cherished part of my days.</p>
+          <p>We grew up side by side, and with every orbit around the sun, the gratitude I feel for your presence only
+            deepens. Some connections go beyond simple friendship; they are rare, quiet promises built in the stars,
+            lasting a lifetime.</p>
+          <p>I was too shy to speak back then, but my feelings have only grown steadier and deeper over time. I am
+            incredibly grateful that the universe aligned our paths, and I cannot imagine my world without your light in
+            it.</p>
+          <p>On your 24th birthday, I wish for you infinite reasons to smile, deep peace, and the absolute best of
+            everything. I will always be right here, walking parallel to you, holding your goals and your happiness
+            close to my heart.</p>
+          <p>Happy 24th birthday, Kavya. You make my entire journey of life beautiful, just by existing. Thank you for
+            being my constant, my anchor, and my most cherished person.</p>
         </div>
         <div class="letter-signature">
           Yours, always and devotedly,
@@ -2270,7 +2604,7 @@
       <!-- 3D Book Narrative Section -->
       <aside class="glass-card book-card">
         <h3 class="book-title">10 Chapters of Friendship</h3>
-        
+
         <div class="book-container">
           <!-- Page Sheet 1 -->
           <div class="book-sheet" id="sheet1" onclick="flipPage(1)" style="z-index: 6;">
@@ -2287,7 +2621,8 @@
             <div class="page-face page-back">
               <div>
                 <h4 class="book-chapter-title">Ch.1: The Spark (2016)</h4>
-                <p class="book-chapter-desc">"In the corner of that tuition room, 2016. Amid chalkboards and old desks, a quiet kid mustered the courage to say hello to the confident girl in front."</p>
+                <p class="book-chapter-desc">"In the corner of that tuition room, 2016. Amid chalkboards and old desks,
+                  a quiet kid mustered the courage to say hello to the confident girl in front."</p>
               </div>
               <div class="book-page-num">1</div>
             </div>
@@ -2299,7 +2634,8 @@
             <div class="page-face page-front">
               <div>
                 <h4 class="book-chapter-title">Ch.2: Laughter (2017)</h4>
-                <p class="book-chapter-desc">"2017. Moving past shyness. Walking home together after classes and realizing we shared an effortlessly matching, dry sense of humor."</p>
+                <p class="book-chapter-desc">"2017. Moving past shyness. Walking home together after classes and
+                  realizing we shared an effortlessly matching, dry sense of humor."</p>
               </div>
               <div class="book-page-num">2</div>
             </div>
@@ -2307,7 +2643,8 @@
             <div class="page-face page-back">
               <div>
                 <h4 class="book-chapter-title">Ch.3: Sanctuaries (2018)</h4>
-                <p class="book-chapter-desc">"2018. Sharing worries about school, life, and early career goals. Speaking with absolute honesty without fear of judgement."</p>
+                <p class="book-chapter-desc">"2018. Sharing worries about school, life, and early career goals. Speaking
+                  with absolute honesty without fear of judgement."</p>
               </div>
               <div class="book-page-num">3</div>
             </div>
@@ -2319,7 +2656,8 @@
             <div class="page-face page-front">
               <div>
                 <h4 class="book-chapter-title">Ch.4: Echoes (2019)</h4>
-                <p class="book-chapter-desc">"2019. Navigating youth's early crossroads. Your steady support and sound advice became the ultimate comfort as our lives expanded."</p>
+                <p class="book-chapter-desc">"2019. Navigating youth's early crossroads. Your steady support and sound
+                  advice became the ultimate comfort as our lives expanded."</p>
               </div>
               <div class="book-page-num">4</div>
             </div>
@@ -2327,7 +2665,8 @@
             <div class="page-face page-back">
               <div>
                 <h4 class="book-chapter-title">Ch.5: Screens (2020)</h4>
-                <p class="book-chapter-desc">"2020. The shifting screens. While isolation separated our physical paths, daily messages and online banter kept the bridge intact."</p>
+                <p class="book-chapter-desc">"2020. The shifting screens. While isolation separated our physical paths,
+                  daily messages and online banter kept the bridge intact."</p>
               </div>
               <div class="book-page-num">5</div>
             </div>
@@ -2339,7 +2678,8 @@
             <div class="page-face page-front">
               <div>
                 <h4 class="book-chapter-title">Ch.6: Storms (2021)</h4>
-                <p class="book-chapter-desc">"2021. Dealing with career stress and exam preparations. Your calm reassurances were the exact remedy to my silent panics."</p>
+                <p class="book-chapter-desc">"2021. Dealing with career stress and exam preparations. Your calm
+                  reassurances were the exact remedy to my silent panics."</p>
               </div>
               <div class="book-page-num">6</div>
             </div>
@@ -2347,7 +2687,8 @@
             <div class="page-face page-back">
               <div>
                 <h4 class="book-chapter-title">Ch.7: Spheres (2022)</h4>
-                <p class="book-chapter-desc">"2022. Graduating and stepping into professional lives. A time of massive transition, yet our core friendship remained unchanged."</p>
+                <p class="book-chapter-desc">"2022. Graduating and stepping into professional lives. A time of massive
+                  transition, yet our core friendship remained unchanged."</p>
               </div>
               <div class="book-page-num">7</div>
             </div>
@@ -2359,7 +2700,8 @@
             <div class="page-face page-front">
               <div>
                 <h4 class="book-chapter-title">Ch.8: Frontiers (2023)</h4>
-                <p class="book-chapter-desc">"2023. Starting jobs in different cities. The distance only proved that a solid decade-long foundation doesn't need proximity."</p>
+                <p class="book-chapter-desc">"2023. Starting jobs in different cities. The distance only proved that a
+                  solid decade-long foundation doesn't need proximity."</p>
               </div>
               <div class="book-page-num">8</div>
             </div>
@@ -2367,7 +2709,8 @@
             <div class="page-face page-back">
               <div>
                 <h4 class="book-chapter-title">Ch.9: Adulting (2024)</h4>
-                <p class="book-chapter-desc">"2024. Handling adult schedules, responsibilities, and fatigue. Yet, a quick text or phone call felt like no time had passed."</p>
+                <p class="book-chapter-desc">"2024. Handling adult schedules, responsibilities, and fatigue. Yet, a
+                  quick text or phone call felt like no time had passed."</p>
               </div>
               <div class="book-page-num">9</div>
             </div>
@@ -2379,7 +2722,8 @@
             <div class="page-face page-front">
               <div>
                 <h4 class="book-chapter-title">Ch.10: Decade (2025)</h4>
-                <p class="book-chapter-desc">"2025. Welcoming the ten-year mark. Knowing that the anchor we built in that tuition classroom has grown into a lifetime treasure."</p>
+                <p class="book-chapter-desc">"2025. Welcoming the ten-year mark. Knowing that the anchor we built in
+                  that tuition classroom has grown into a lifetime treasure."</p>
               </div>
               <div class="book-page-num">10</div>
             </div>
@@ -2387,7 +2731,8 @@
             <div class="page-face page-back">
               <div>
                 <h4 class="book-chapter-title">Today (2026)</h4>
-                <p class="book-chapter-desc">"June 25, 2026. Turning 24. A full decade of walked steps. Standing steady, wishing you the brightest future orbit yet!"</p>
+                <p class="book-chapter-desc">"June 25, 2026. Turning 24. A full decade of walked steps. Standing steady,
+                  wishing you the brightest future orbit yet!"</p>
               </div>
               <div class="book-page-num">24th</div>
             </div>
@@ -2417,17 +2762,20 @@
         <button class="tab-btn" onclick="switchSurpriseTab(1)">Constellation Connect</button>
         <button class="tab-btn" onclick="switchSurpriseTab(2)">Cosmic Fortunes</button>
         <button class="tab-btn" onclick="switchSurpriseTab(3)">Mystery Scratch</button>
+        <button class="tab-btn" onclick="switchSurpriseTab(4)">Star Lanterns</button>
+        <button class="tab-btn" onclick="switchSurpriseTab(5)">Time Capsule</button>
+        <button class="tab-btn" onclick="switchSurpriseTab(6)">Magic 8-Ball</button>
       </div>
 
       <!-- TAB 1: Cake -->
       <div class="tab-content active glass-card" id="tab-cake">
         <div class="cake-container">
           <p class="cake-instructions">"Make a wish, and tap the flames to blow out the candles..."</p>
-          
+
           <div class="cake">
             <!-- 3D Cake Plate -->
             <div class="plate"></div>
-            
+
             <!-- Tier 1: Bottom Tier -->
             <div class="tier bottom-tier">
               <div class="tier-top"></div>
@@ -2462,21 +2810,38 @@
                   <span class="sprinkle">✦</span>
                 </div>
               </div>
-              
+
               <!-- 5 Interactive Candles standing in 3D perspective -->
               <div class="candles-container">
-                <div class="candle" id="c1" onclick="blowCandle(1)"><div class="flame"></div><div class="smoke"></div></div>
-                <div class="candle" id="c2" onclick="blowCandle(2)"><div class="flame"></div><div class="smoke"></div></div>
-                <div class="candle" id="c3" onclick="blowCandle(3)"><div class="flame"></div><div class="smoke"></div></div>
-                <div class="candle" id="c4" onclick="blowCandle(4)"><div class="flame"></div><div class="smoke"></div></div>
-                <div class="candle" id="c5" onclick="blowCandle(5)"><div class="flame"></div><div class="smoke"></div></div>
+                <div class="candle" id="c1" onclick="blowCandle(1)">
+                  <div class="flame"></div>
+                  <div class="smoke"></div>
+                </div>
+                <div class="candle" id="c2" onclick="blowCandle(2)">
+                  <div class="flame"></div>
+                  <div class="smoke"></div>
+                </div>
+                <div class="candle" id="c3" onclick="blowCandle(3)">
+                  <div class="flame"></div>
+                  <div class="smoke"></div>
+                </div>
+                <div class="candle" id="c4" onclick="blowCandle(4)">
+                  <div class="flame"></div>
+                  <div class="smoke"></div>
+                </div>
+                <div class="candle" id="c5" onclick="blowCandle(5)">
+                  <div class="flame"></div>
+                  <div class="smoke"></div>
+                </div>
               </div>
             </div>
           </div>
 
           <div class="certificate-panel" id="certificate">
             <h4 class="cert-title">✦ Celestial Star Order ✦</h4>
-            <p class="cert-body">"This digital certificate is awarded to <strong>Kavya</strong> for being the most supportive, constant, and irreplaceable friend in the universe for 10 straight years. Certified on June 25, 2026."</p>
+            <p class="cert-body">"This digital certificate is awarded to <strong>Kavya</strong> for being the most
+              supportive, constant, and irreplaceable friend in the universe for 10 straight years. Certified on June
+              25, 2026."</p>
           </div>
         </div>
       </div>
@@ -2484,33 +2849,42 @@
       <!-- TAB 2: Constellation Connect Puzzle Game -->
       <div class="tab-content glass-card" id="tab-constellation">
         <div class="constellation-wrapper">
-          <p class="constellation-instructions">"Drag lines to connect the stars in chronological order from 2016 to 2026 to light up her constellation..."</p>
-          
+          <p class="constellation-instructions">"Drag lines to connect the stars in chronological order from 2016 to
+            2026 to light up her constellation..."</p>
+
           <div class="constellation-container" id="const-field">
             <canvas id="constellation-canvas"></canvas>
-            
+
             <div class="constellation-stars-overlay">
-              <div class="divider-star" style="position:absolute; left:40px; top:170px; cursor:pointer;" id="const-node-0">
+              <div class="divider-star" style="position:absolute; left:40px; top:170px; cursor:pointer;"
+                id="const-node-0">
                 ★ <span class="const-node-label">2016: Class</span>
               </div>
-              <div class="divider-star" style="position:absolute; left:110px; top:80px; cursor:pointer;" id="const-node-1">
+              <div class="divider-star" style="position:absolute; left:110px; top:80px; cursor:pointer;"
+                id="const-node-1">
                 ★ <span class="const-node-label">2017: First Talk</span>
               </div>
-              <div class="divider-star" style="position:absolute; left:230px; top:70px; cursor:pointer;" id="const-node-2">
+              <div class="divider-star" style="position:absolute; left:230px; top:70px; cursor:pointer;"
+                id="const-node-2">
                 ★ <span class="const-node-label">2020: Exams</span>
               </div>
-              <div class="divider-star" style="position:absolute; left:160px; top:190px; cursor:pointer;" id="const-node-3">
+              <div class="divider-star" style="position:absolute; left:160px; top:190px; cursor:pointer;"
+                id="const-node-3">
                 ★ <span class="const-node-label">2023: Career</span>
               </div>
-              <div class="divider-star" style="position:absolute; left:240px; top:230px; cursor:pointer;" id="const-node-4">
+              <div class="divider-star" style="position:absolute; left:240px; top:230px; cursor:pointer;"
+                id="const-node-4">
                 ★ <span class="const-node-label">2026: 24th Orbit</span>
               </div>
             </div>
 
             <div class="constellation-success-overlay" id="const-success">
               <h4 class="const-success-title">✦ Constellation Complete! ✦</h4>
-              <p class="cert-body">"Kavya — A Star in our Universe. In ten years of friendship, your light has always guided the path."</p>
-              <p class="cert-body" style="color: var(--neon-pink); font-size: 0.85rem; margin-top: 8px; font-weight: 600; text-shadow: 0 0 8px var(--neon-pink);">✦ Our constellation is written in the shape of a heart ✦</p>
+              <p class="cert-body">"Kavya — A Star in our Universe. In ten years of friendship, your light has always
+                guided the path."</p>
+              <p class="cert-body"
+                style="color: var(--neon-pink); font-size: 0.85rem; margin-top: 8px; font-weight: 600; text-shadow: 0 0 8px var(--neon-pink);">
+                ✦ Our constellation is written in the shape of a heart ✦</p>
             </div>
           </div>
         </div>
@@ -2531,7 +2905,9 @@
               </div>
               <div class="card-back">
                 <h4 class="card-back-title">The Star Path</h4>
-                <p class="card-back-desc">"Your 24th orbit holds the card of pathfinders. This year will bring unexpected doors swinging open in your career and a brilliant clarity on your personal aspirations."</p>
+                <p class="card-back-desc">"Your 24th orbit holds the card of pathfinders. This year will bring
+                  unexpected doors swinging open in your career and a brilliant clarity on your personal aspirations."
+                </p>
               </div>
             </div>
           </div>
@@ -2548,7 +2924,8 @@
               </div>
               <div class="card-back">
                 <h4 class="card-back-title">Ocean of Peace</h4>
-                <p class="card-back-desc">"A balance card. You have been the calm anchor for others; this year, the stars align to bring that deep peace, security, and restoration back into your own life."</p>
+                <p class="card-back-desc">"A balance card. You have been the calm anchor for others; this year, the
+                  stars align to bring that deep peace, security, and restoration back into your own life."</p>
               </div>
             </div>
           </div>
@@ -2565,7 +2942,8 @@
               </div>
               <div class="card-back">
                 <h4 class="card-back-title">Bright Nebula</h4>
-                <p class="card-back-desc">"A card of laughter and adventure. You will find yourself exploring new places, laughing harder than before, and creating stories you will tell at the 20-year milestone."</p>
+                <p class="card-back-desc">"A card of laughter and adventure. You will find yourself exploring new
+                  places, laughing harder than before, and creating stories you will tell at the 20-year milestone."</p>
               </div>
             </div>
           </div>
@@ -2575,13 +2953,54 @@
       <!-- TAB 4: Interactive Scratch Ticket -->
       <div class="tab-content" id="tab-scratch">
         <div class="scratch-wrapper">
-          <p class="constellation-instructions">"Use your finger/mouse to scratch off the nebula dust and reveal Gokul's secret wish..."</p>
+          <p class="constellation-instructions">"Use your finger/mouse to scratch off the nebula dust and reveal Gokul's
+            secret wish..."</p>
           <div class="scratch-container">
             <div class="scratch-underlay">
               <h4>✦ The Secret Wish ✦</h4>
-              <p>"To Kavya: A bond that grows deeper with every orbit. Happy 24th Birthday to the person who holds my heart's deepest gratitude and quiet devotion. Thank you for ten beautiful years!"</p>
+              <p>"To Kavya: A bond that grows deeper with every orbit. Happy 24th Birthday to the person who holds my
+                heart's deepest gratitude and quiet devotion. Thank you for ten beautiful years!"</p>
             </div>
             <canvas id="scratch-canvas"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 5: Star Lanterns -->
+      <div class="tab-content glass-card" id="tab-lanterns">
+        <div style="padding: 20px; text-align: center;">
+          <p class="constellation-instructions">"Tap the cosmic sky to release a star lantern of wishes..."</p>
+          <div class="lantern-canvas" id="lantern-sky" onclick="releaseLantern(event)">
+            <!-- Lanterns generated here -->
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 6: Time Capsule -->
+      <div class="tab-content glass-card" id="tab-capsule">
+        <div class="time-capsule">
+          <p class="constellation-instructions" style="margin-bottom: 20px;">"Enter the 4-digit year our friendship
+            began to unlock the time capsule."</p>
+          <input type="text" id="capsule-code" maxlength="4" placeholder="YYYY" onkeyup="checkCapsuleCode()">
+          <div class="capsule-content" id="capsule-secret">
+            <h4 class="cert-title" style="margin-bottom:10px;">✦ The Vault is Open ✦</h4>
+            <p class="cert-body" style="font-size: 1.1rem; line-height: 1.8;">
+              "From 2016 to forever. We've survived exams, shared endless conversations, and laughed until it hurt.
+              Here's to the next 10 years of this amazing journey. I wouldn't trade it for the world."
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 7: Magic 8-Ball -->
+      <div class="tab-content glass-card" id="tab-8ball">
+        <div class="magic-8ball-container">
+          <p class="constellation-instructions" style="margin-bottom: 30px;">"Tap the cosmic orb to reveal a memory or
+            inside joke..."</p>
+          <div class="magic-8ball" id="magic-orb" onclick="shakeOrb()">
+            <div class="triangle">
+              <span class="answer-text" id="orb-answer">Ask again</span>
+            </div>
           </div>
         </div>
       </div>
@@ -2603,7 +3022,8 @@
       <div class="memories-grid">
         <!-- Frame 1 -->
         <div class="memory-frame" id="frame_p1" onclick="onFrameClick(event, 'p1')">
-          <input type="file" id="upload_p1" accept="image/*" style="display:none;" onchange="onUploadSelect(event, 'p1')">
+          <input type="file" id="upload_p1" accept="image/*" style="display:none;"
+            onchange="onUploadSelect(event, 'p1')">
           <div class="memory-bg" id="bg_p1"></div>
           <div class="memory-inner">
             <span class="memory-icon">✦</span>
@@ -2614,7 +3034,8 @@
 
         <!-- Frame 2 -->
         <div class="memory-frame" id="frame_p2" onclick="onFrameClick(event, 'p2')">
-          <input type="file" id="upload_p2" accept="image/*" style="display:none;" onchange="onUploadSelect(event, 'p2')">
+          <input type="file" id="upload_p2" accept="image/*" style="display:none;"
+            onchange="onUploadSelect(event, 'p2')">
           <div class="memory-bg" id="bg_p2"></div>
           <div class="memory-inner">
             <span class="memory-icon">✦</span>
@@ -2625,7 +3046,8 @@
 
         <!-- Frame 3 -->
         <div class="memory-frame" id="frame_p3" onclick="onFrameClick(event, 'p3')">
-          <input type="file" id="upload_p3" accept="image/*" style="display:none;" onchange="onUploadSelect(event, 'p3')">
+          <input type="file" id="upload_p3" accept="image/*" style="display:none;"
+            onchange="onUploadSelect(event, 'p3')">
           <div class="memory-bg" id="bg_p3"></div>
           <div class="memory-inner">
             <span class="memory-icon">✦</span>
@@ -2636,7 +3058,8 @@
 
         <!-- Frame 4 -->
         <div class="memory-frame" id="frame_p4" onclick="onFrameClick(event, 'p4')">
-          <input type="file" id="upload_p4" accept="image/*" style="display:none;" onchange="onUploadSelect(event, 'p4')">
+          <input type="file" id="upload_p4" accept="image/*" style="display:none;"
+            onchange="onUploadSelect(event, 'p4')">
           <div class="memory-bg" id="bg_p4"></div>
           <div class="memory-inner">
             <span class="memory-icon">✦</span>
@@ -2647,7 +3070,8 @@
 
         <!-- Frame 5 -->
         <div class="memory-frame" id="frame_p5" onclick="onFrameClick(event, 'p5')">
-          <input type="file" id="upload_p5" accept="image/*" style="display:none;" onchange="onUploadSelect(event, 'p5')">
+          <input type="file" id="upload_p5" accept="image/*" style="display:none;"
+            onchange="onUploadSelect(event, 'p5')">
           <div class="memory-bg" id="bg_p5"></div>
           <div class="memory-inner">
             <span class="memory-icon">✦</span>
@@ -2658,7 +3082,8 @@
       </div>
 
       <div class="memories-action-row">
-        <button class="action-btn" onclick="clearUploadedMemories()" title="Clear all custom memories">Reset Photos</button>
+        <button class="action-btn" onclick="clearUploadedMemories()" title="Clear all custom memories">Reset
+          Photos</button>
       </div>
     </section>
 
@@ -2681,18 +3106,22 @@
           </div>
         </div>
         <span class="jar-label">The Wishing Jar</span>
-        <p class="book-hint" style="margin-top:15px; max-width:200px;">Tap the jar to release the floating wishes board bubbles...</p>
+        <p class="book-hint" style="margin-top:15px; max-width:200px;">Tap the jar to release the floating wishes board
+          bubbles...</p>
 
         <!-- Sky Lantern Launcher Panel -->
         <div class="lantern-action-card">
           <p class="book-hint" style="color:var(--gold-light);">Release a Birthday Lantern into the digital sky</p>
           <button class="btn-lantern" onclick="releaseSkyLantern()">Release Lantern</button>
-          <button class="btn-lantern" style="background:transparent; border:1px solid rgba(255,255,255,0.2); color:#fff; box-shadow:none; margin-left: 8px;" onclick="clearCustomWishes()">Reset Wishes</button>
+          <button class="btn-lantern"
+            style="background:transparent; border:1px solid rgba(255,255,255,0.2); color:#fff; box-shadow:none; margin-left: 8px;"
+            onclick="clearCustomWishes()">Reset Wishes</button>
         </div>
 
         <!-- Custom Wish Pinning Option -->
         <div class="wish-creator-card">
-          <p class="book-hint" style="color:var(--gold-light); margin-bottom: 4px;">Pin a new wish or memory to the board</p>
+          <p class="book-hint" style="color:var(--gold-light); margin-bottom: 4px;">Pin a new wish or memory to the
+            board</p>
           <textarea id="custom-wish-text" placeholder="Type your blessing or memory here..." maxlength="150"></textarea>
           <div class="wish-creator-controls">
             <div class="color-select-row">
@@ -2715,7 +3144,7 @@
 
     <!-- Footer Seal -->
     <footer class="footer-seal">
-      Gokul &nbsp;·&nbsp; for Kavya &nbsp;·&nbsp; June 25, 2026 &nbsp;·&nbsp; 
+      Gokul &nbsp;·&nbsp; for Kavya &nbsp;·&nbsp; June 25, 2026 &nbsp;·&nbsp;
     </footer>
   </div>
 
@@ -2732,12 +3161,13 @@
   <div class="modal-veil" id="lightbox-veil" onclick="onLightboxVeilClose(event)">
     <div class="modal-dialog lightbox-dialog">
       <button class="modal-close-btn" onclick="closeLightbox()">✕</button>
-      
+
       <div class="lightbox-img-wrapper">
         <img src="" id="l-img" alt="Lightbox Visual" style="display:none;">
         <div class="lightbox-placeholder" id="l-placeholder">
           <div class="divider-star" style="font-size:2.5rem">✦</div>
-          <span style="font-family: var(--font-title); font-size:0.75rem; letter-spacing: 0.15em;">No Image Uploaded</span>
+          <span style="font-family: var(--font-title); font-size:0.75rem; letter-spacing: 0.15em;">No Image
+            Uploaded</span>
         </div>
       </div>
 
@@ -2745,7 +3175,7 @@
         <div class="lightbox-year" id="l-year">2016</div>
         <h4 class="lightbox-title" id="l-title">Classroom Days</h4>
         <p class="lightbox-desc" id="l-desc">Short descriptions of the frame memory.</p>
-        
+
         <div class="lightbox-controls">
           <button class="lightbox-btn" onclick="navigateLightbox(-1)">← Previous</button>
           <button class="lightbox-btn active-action" onclick="triggerUploadFromLightbox()">Upload Photo</button>
@@ -2771,29 +3201,29 @@
         this.init();
         if (this.ctx.state === 'suspended') this.ctx.resume();
         const t = this.ctx.currentTime + delaySeconds;
-        
+
         const osc = this.ctx.createOscillator();
         const gain = this.ctx.createGain();
         const delay = this.ctx.createDelay();
         const feedback = this.ctx.createGain();
-        
+
         osc.type = 'sine';
         osc.frequency.setValueAtTime(freq, t);
-        
+
         gain.gain.setValueAtTime(0.15, t);
         gain.gain.exponentialRampToValueAtTime(0.001, t + 1.2);
-        
+
         delay.delayTime.value = 0.25;
-        feedback.gain.value = 0.35; 
-        
+        feedback.gain.value = 0.35;
+
         osc.connect(gain);
         gain.connect(this.ctx.destination);
-        
+
         gain.connect(delay);
         delay.connect(feedback);
         feedback.connect(delay);
         delay.connect(this.ctx.destination);
-        
+
         osc.start(t);
         osc.stop(t + 1.3);
       }
@@ -2887,16 +3317,16 @@
       const splash = document.getElementById('splash');
       splash.style.opacity = '0';
       splash.style.transform = 'scale(1.05)';
-      
+
       synth.init();
       synth.playCelebration();
-      
+
       setTimeout(() => {
         splash.style.display = 'none';
         const content = document.getElementById('app-content');
         content.style.opacity = '1';
         content.style.transform = 'translateY(0)';
-        
+
         // Initial bursts
         const w = window.innerWidth;
         const h = window.innerHeight;
@@ -2931,7 +3361,7 @@
     window.addEventListener('mousemove', (e) => {
       mouseX = e.clientX;
       mouseY = e.clientY;
-      
+
       // Spawn stardust trail
       const now = Date.now();
       if (now - lastSparkTime > 35) { // ~30Hz rate
@@ -2947,9 +3377,9 @@
 
     // Populate layered star clusters for deep 3D parallax
     const layers = [
-      { count: 60, speedFactor: 0.02, sizeMax: 0.9, depth: 3 }, 
-      { count: 30, speedFactor: 0.06, sizeMax: 1.5, depth: 2 }, 
-      { count: 12, speedFactor: 0.15, sizeMax: 2.5, depth: 1 }  
+      { count: 60, speedFactor: 0.02, sizeMax: 0.9, depth: 3 },
+      { count: 30, speedFactor: 0.06, sizeMax: 1.5, depth: 2 },
+      { count: 12, speedFactor: 0.15, sizeMax: 2.5, depth: 1 }
     ];
     const starsPool = [];
 
@@ -2996,19 +3426,19 @@
         c.translate(this.x, this.y);
         c.rotate(this.rotation);
         c.fillStyle = this.color;
-        
+
         if (this.type === 'star') {
           c.beginPath();
           const spikes = 5;
           const outerR = this.size;
           const innerR = this.size / 2;
-          let r = -Math.PI/2;
+          let r = -Math.PI / 2;
           c.moveTo(0, -outerR);
           for (let i = 0; i < spikes; i++) {
-            c.lineTo(Math.cos(r)*outerR, Math.sin(r)*outerR);
-            r += Math.PI/spikes;
-            c.lineTo(Math.cos(r)*innerR, Math.sin(r)*innerR);
-            r += Math.PI/spikes;
+            c.lineTo(Math.cos(r) * outerR, Math.sin(r) * outerR);
+            r += Math.PI / spikes;
+            c.lineTo(Math.cos(r) * innerR, Math.sin(r) * innerR);
+            r += Math.PI / spikes;
           }
           c.closePath();
           c.fill();
@@ -3016,9 +3446,9 @@
           c.beginPath();
           const s = this.size;
           c.moveTo(0, -s);
-          c.lineTo(s*0.7, 0);
+          c.lineTo(s * 0.7, 0);
           c.lineTo(0, s);
-          c.lineTo(-s*0.7, 0);
+          c.lineTo(-s * 0.7, 0);
           c.closePath();
           c.fill();
         }
@@ -3041,14 +3471,14 @@
 
       starsPool.forEach((s) => {
         const alpha = 0.2 + 0.7 * Math.abs(Math.sin(ticks * 1.5 + s.phase));
-        
-        const mouseDriftX = (mouseX - window.innerWidth/2) * s.speedFactor;
-        const mouseDriftY = (mouseY - window.innerHeight/2) * s.speedFactor;
+
+        const mouseDriftX = (mouseX - window.innerWidth / 2) * s.speedFactor;
+        const mouseDriftY = (mouseY - window.innerHeight / 2) * s.speedFactor;
         const scrollOffset = scrollY * s.speedFactor * 1.8;
-        
+
         let targetX = (s.x * canvas.width - mouseDriftX) % canvas.width;
         let targetY = (s.y * canvas.height - mouseDriftY - scrollOffset) % canvas.height;
-        
+
         if (targetX < 0) targetX += canvas.width;
         if (targetY < 0) targetY += canvas.height;
 
@@ -3087,7 +3517,7 @@
         e.target.closest('.envelope-seal') ||
         e.target.closest('.scratch-container')
       ) return;
-      
+
       synth.init();
       synth.playSparkle();
       spawnExplosion(e.clientX, e.clientY);
@@ -3097,17 +3527,17 @@
     function flipPage(sheetNum) {
       synth.init();
       synth.playChime();
-      
+
       const sheet = document.getElementById(`sheet${sheetNum}`);
       const hint = document.getElementById('book-hint-txt');
       const container = document.querySelector('.book-container');
-      
+
       if (!sheet.classList.contains('flipped')) {
         sheet.classList.add('flipped');
-        sheet.style.zIndex = 10 + sheetNum; 
+        sheet.style.zIndex = 10 + sheetNum;
       } else {
         sheet.classList.remove('flipped');
-        sheet.style.zIndex = 10 - sheetNum; 
+        sheet.style.zIndex = 10 - sheetNum;
       }
 
       // Check if any pages are flipped to toggle 'opened' translation shifting
@@ -3134,7 +3564,7 @@
       synth.playSparkle();
       const tabs = document.querySelectorAll('#surprises .tab-btn');
       const contents = document.querySelectorAll('#surprises .tab-content');
-      
+
       tabs.forEach((t, i) => {
         if (i === idx) {
           t.classList.add('active');
@@ -3156,9 +3586,9 @@
     function flipCard(cardEl) {
       synth.init();
       synth.playChime();
-      
+
       cardEl.classList.toggle('flipped');
-      
+
       // Spawn tiny star explosion at card center
       const rect = cardEl.getBoundingClientRect();
       spawnExplosion(rect.left + rect.width / 2, rect.top + rect.height / 2);
@@ -3168,22 +3598,22 @@
     const candlesList = new Set();
     function blowCandle(id) {
       if (candlesList.has(id)) return;
-      
+
       synth.init();
       synth.playBlow();
-      
+
       const candle = document.getElementById(`c${id}`);
       candle.classList.add('blown');
       candlesList.add(id);
 
       const rect = candle.getBoundingClientRect();
-      spawnExplosion(rect.left + rect.width/2, rect.top);
+      spawnExplosion(rect.left + rect.width / 2, rect.top);
 
       if (candlesList.size === 5) {
         setTimeout(() => {
           synth.playCelebration();
           document.getElementById('certificate').style.display = 'block';
-          
+
           const w = window.innerWidth;
           const h = window.innerHeight;
           for (let i = 0; i < 15; i++) {
@@ -3211,12 +3641,12 @@
       const cCanvas = document.getElementById('constellation-canvas');
       cCanvas.width = 290;
       cCanvas.height = 290;
-      
+
       nextNodeIdx = 0;
       isDrawing = false;
       dragStartNode = null;
       document.getElementById('const-success').style.display = 'none';
-      
+
       highlightNextConstellationNode();
       drawConstellationLines();
     }
@@ -3247,13 +3677,13 @@
       const cCanvas = document.getElementById('constellation-canvas');
       const cCtx = cCanvas.getContext('2d');
       cCtx.clearRect(0, 0, cCanvas.width, cCanvas.height);
-      
+
       cCtx.strokeStyle = 'rgba(251, 191, 36, 0.55)';
       cCtx.shadowColor = 'rgba(251, 191, 36, 0.7)';
       cCtx.shadowBlur = 8;
       cCtx.lineWidth = 2.5;
       cCtx.lineCap = 'round';
-      
+
       if (nextNodeIdx > 0) {
         cCtx.beginPath();
         cCtx.moveTo(constNodes[0].x, constNodes[0].y);
@@ -3288,23 +3718,23 @@
     function startConnectDrag(e) {
       if (e.cancelable) e.preventDefault();
       synth.init();
-      
+
       const rect = constField.getBoundingClientRect();
       const clientX = e.clientX || (e.touches && e.touches[0].clientX);
       const clientY = e.clientY || (e.touches && e.touches[0].clientY);
-      
+
       const x = clientX - rect.left;
       const y = clientY - rect.top;
-      
+
       const activeNode = constNodes[nextNodeIdx];
       const dist = Math.hypot(x - activeNode.x, y - activeNode.y);
-      
+
       // Expanded click tolerance (45px instead of 26px) for forgiving touch interaction
       if (dist < 45) {
         isDrawing = true;
         dragStartNode = activeNode;
         synth.playChime();
-        
+
         window.addEventListener('mousemove', moveConnectDrag);
         window.addEventListener('touchmove', moveConnectDrag, { passive: false });
         window.addEventListener('mouseup', endConnectDrag);
@@ -3315,15 +3745,15 @@
     function moveConnectDrag(e) {
       if (!isDrawing) return;
       if (e.cancelable) e.preventDefault();
-      
+
       const rect = constField.getBoundingClientRect();
       const clientX = e.clientX || (e.touches && e.touches[0].clientX);
       const clientY = e.clientY || (e.touches && e.touches[0].clientY);
       const x = clientX - rect.left;
       const y = clientY - rect.top;
-      
+
       drawConstellationLines();
-      
+
       const cCanvas = document.getElementById('constellation-canvas');
       const cCtx = cCanvas.getContext('2d');
       cCtx.beginPath();
@@ -3338,18 +3768,18 @@
     function endConnectDrag(e) {
       if (!isDrawing) return;
       isDrawing = false;
-      
+
       window.removeEventListener('mousemove', moveConnectDrag);
       window.removeEventListener('touchmove', moveConnectDrag);
       window.removeEventListener('mouseup', endConnectDrag);
       window.removeEventListener('touchend', endConnectDrag);
-      
+
       const rect = constField.getBoundingClientRect();
       const clientX = e.clientX || (e.changedTouches && e.changedTouches[0].clientX);
       const clientY = e.clientY || (e.changedTouches && e.changedTouches[0].clientY);
       const x = clientX - rect.left;
       const y = clientY - rect.top;
-      
+
       const targetNode = constNodes[nextNodeIdx + 1];
       if (targetNode) {
         const dist = Math.hypot(x - targetNode.x, y - targetNode.y);
@@ -3358,12 +3788,12 @@
           nextNodeIdx++;
           synth.playSparkle();
           spawnExplosion(targetNode.x + rect.left, targetNode.y + rect.top);
-          
+
           if (nextNodeIdx === 4) {
             setTimeout(() => {
               synth.playCelebration();
               document.getElementById('const-success').style.display = 'flex';
-              
+
               const fieldRect = constField.getBoundingClientRect();
               for (let i = 0; i < 12; i++) {
                 setTimeout(() => {
@@ -3376,7 +3806,7 @@
           synth.playBuzzer();
         }
       }
-      
+
       highlightNextConstellationNode();
       drawConstellationLines();
     }
@@ -3389,38 +3819,38 @@
     function initScratchCard() {
       scratchCanvas = document.getElementById('scratch-canvas');
       scratchCtx = scratchCanvas.getContext('2d');
-      
+
       // Sync size bounding rect
       const rect = scratchCanvas.parentNode.getBoundingClientRect();
       scratchCanvas.width = rect.width;
       scratchCanvas.height = rect.height;
       scratchCanvas.style.opacity = '1';
-      
+
       // Paint metal overlay
-      scratchCtx.clearRect(0,0,scratchCanvas.width, scratchCanvas.height);
-      const grad = scratchCtx.createLinearGradient(0,0,scratchCanvas.width, scratchCanvas.height);
+      scratchCtx.clearRect(0, 0, scratchCanvas.width, scratchCanvas.height);
+      const grad = scratchCtx.createLinearGradient(0, 0, scratchCanvas.width, scratchCanvas.height);
       grad.addColorStop(0, '#1e0c3a');
       grad.addColorStop(0.5, '#4c1d95');
       grad.addColorStop(1, '#1e1b4b');
       scratchCtx.fillStyle = grad;
       scratchCtx.fillRect(0, 0, scratchCanvas.width, scratchCanvas.height);
-      
+
       // Paint dashed inner border
       scratchCtx.strokeStyle = 'rgba(251,191,36,0.3)';
       scratchCtx.lineWidth = 1.5;
       scratchCtx.setLineDash([5, 5]);
       scratchCtx.strokeRect(8, 8, scratchCanvas.width - 16, scratchCanvas.height - 16);
       scratchCtx.setLineDash([]);
-      
+
       // Calligraphy instructions
       scratchCtx.font = 'normal 0.72rem Cinzel, serif';
       scratchCtx.fillStyle = 'rgba(255,255,255,0.7)';
       scratchCtx.textAlign = 'center';
-      scratchCtx.fillText('TAP & RUB OR COATING', scratchCanvas.width/2, scratchCanvas.height/2 - 10);
+      scratchCtx.fillText('TAP & RUB OR COATING', scratchCanvas.width / 2, scratchCanvas.height / 2 - 10);
       scratchCtx.font = 'italic 0.8rem "Playfair Display", serif';
       scratchCtx.fillStyle = 'var(--gold-light)';
-      scratchCtx.fillText('TO REVEAL THE CAPSLOCK', scratchCanvas.width/2, scratchCanvas.height/2 + 15);
-      
+      scratchCtx.fillText('TO REVEAL THE CAPSLOCK', scratchCanvas.width / 2, scratchCanvas.height / 2 + 15);
+
       // Bind Events
       scratchCanvas.addEventListener('mousedown', startScratch);
       scratchCanvas.addEventListener('touchstart', startScratch, { passive: false });
@@ -3430,12 +3860,12 @@
       if (e.cancelable) e.preventDefault();
       synth.init();
       isScratching = true;
-      
+
       window.addEventListener('mousemove', scratchDrag);
       window.addEventListener('touchmove', scratchDrag, { passive: false });
       window.addEventListener('mouseup', stopScratch);
       window.addEventListener('touchend', stopScratch);
-      
+
       scratchDrag(e);
     }
 
@@ -3443,28 +3873,28 @@
     function scratchDrag(e) {
       if (!isScratching) return;
       if (e.cancelable) e.preventDefault();
-      
+
       const rect = scratchCanvas.getBoundingClientRect();
       const clientX = e.clientX || (e.touches && e.touches[0].clientX);
       const clientY = e.clientY || (e.touches && e.touches[0].clientY);
-      
+
       const x = clientX - rect.left;
       const y = clientY - rect.top;
-      
+
       // destination-out compositing rubs pixels away
       scratchCtx.globalCompositeOperation = 'destination-out';
       scratchCtx.beginPath();
       scratchCtx.arc(x, y, 22, 0, Math.PI * 2);
       scratchCtx.fill();
-      
+
       // Play wind sounds
       scratchPixelCheckTimer++;
       if (scratchPixelCheckTimer % 8 === 0) {
         synth.playBlow();
-        
+
         // Spawn sparks around pointer
         spawnExplosion(clientX, clientY);
-        
+
         // Check transparency progress
         checkScratchPercentage();
       }
@@ -3482,14 +3912,14 @@
       const imgData = scratchCtx.getImageData(0, 0, scratchCanvas.width, scratchCanvas.height);
       const pixels = imgData.data;
       let transparentCount = 0;
-      
+
       // Sample pixels to save processing latency
       for (let i = 0; i < pixels.length; i += 32) {
-        if (pixels[i+3] === 0) { // Alpha is zero (fully rubbed)
+        if (pixels[i + 3] === 0) { // Alpha is zero (fully rubbed)
           transparentCount++;
         }
       }
-      
+
       const ratio = transparentCount / (pixels.length / 32);
       if (ratio > 0.52) {
         // Automatically reveal everything
@@ -3497,11 +3927,11 @@
         setTimeout(() => {
           scratchCanvas.remove();
           synth.playCelebration();
-          
+
           const rect = scratchCanvas.parentNode.getBoundingClientRect();
           for (let i = 0; i < 8; i++) {
             setTimeout(() => {
-              spawnExplosion(rect.left + Math.random()*rect.width, rect.top + Math.random()*rect.height);
+              spawnExplosion(rect.left + Math.random() * rect.width, rect.top + Math.random() * rect.height);
             }, i * 60);
           }
         }, 500);
@@ -3524,21 +3954,21 @@
     function onUploadSelect(e, key) {
       const file = e.target.files[0];
       if (!file) return;
-      
+
       const reader = new FileReader();
-      reader.onload = function(evt) {
+      reader.onload = function (evt) {
         localStorage.setItem(`kavya_img_${key}`, evt.target.result);
         syncFrameImages();
-        
+
         if (document.getElementById('lightbox-veil').classList.contains('active') && activeLightboxKey === key) {
           openLightbox(key);
         }
-        
+
         synth.init();
         synth.playSparkle();
-        
+
         const rect = document.getElementById(`frame_${key}`).getBoundingClientRect();
-        spawnExplosion(rect.left + rect.width/2, rect.top + rect.height/2);
+        spawnExplosion(rect.left + rect.width / 2, rect.top + rect.height / 2);
       };
       reader.readAsDataURL(file);
     }
@@ -3549,7 +3979,7 @@
         const dataUrl = localStorage.getItem(`kavya_img_${k}`);
         const frame = document.getElementById(`frame_${k}`);
         const bg = document.getElementById(`bg_${k}`);
-        
+
         if (dataUrl) {
           bg.style.backgroundImage = `url(${dataUrl})`;
           bg.style.opacity = '1';
@@ -3579,10 +4009,10 @@
       activeLightboxKey = key;
       const data = timelineData[key];
       const dataUrl = localStorage.getItem(`kavya_img_${key}`);
-      
+
       const img = document.getElementById('l-img');
       const placeholder = document.getElementById('l-placeholder');
-      
+
       if (dataUrl) {
         img.src = dataUrl;
         img.style.display = 'block';
@@ -3592,11 +4022,11 @@
         img.style.display = 'none';
         placeholder.style.display = 'flex';
       }
-      
+
       document.getElementById('l-year').textContent = data.y;
       document.getElementById('l-title').textContent = data.t;
       document.getElementById('l-desc').textContent = data.b;
-      
+
       document.getElementById('lightbox-veil').classList.add('active');
     }
 
@@ -3625,11 +4055,11 @@
     function launchWishBubbles() {
       synth.init();
       synth.playChime();
-      
+
       const allWishes = defaultWishes;
       const rect = document.querySelector('.wishing-jar').getBoundingClientRect();
       const originX = rect.left + rect.width / 2;
-      
+
       allWishes.forEach((w, idx) => {
         setTimeout(() => {
           createWishBubble(w, originX);
@@ -3640,22 +4070,22 @@
     function createWishBubble(wish, originX) {
       const bubble = document.createElement('div');
       bubble.className = `wish-bubble ${wish.color}`;
-      
+
       const drift = -120 + Math.random() * 240;
       bubble.style.left = `${originX - 22}px`;
       bubble.style.setProperty('--drift', `${drift}px`);
       bubble.style.animationDuration = `${6 + Math.random() * 4}s`;
-      
+
       const initials = wish.sender.trim().substring(0, 2).toUpperCase();
       bubble.innerHTML = `<span class="wish-bubble-inner">${initials}</span>`;
-      
+
       bubble.onclick = (e) => {
         e.stopPropagation();
         popWishBubble(bubble, wish);
       };
-      
+
       document.body.appendChild(bubble);
-      
+
       setTimeout(() => {
         if (bubble.parentElement) bubble.remove();
       }, 10000);
@@ -3664,10 +4094,10 @@
     function popWishBubble(bubbleEl, wish) {
       synth.init();
       synth.playSparkle();
-      
+
       const rect = bubbleEl.getBoundingClientRect();
       spawnExplosion(rect.left + 22, rect.top + 22);
-      
+
       bubbleEl.remove();
       showWishDialog(wish.sender, wish.text);
     }
@@ -3676,22 +4106,22 @@
     function releaseSkyLantern() {
       synth.init();
       const customWish = prompt("Write a warm blessing or memory to carry on the lantern:", "May your year be filled with smiles...");
-      if (customWish === null) return; 
-      
+      if (customWish === null) return;
+
       synth.playChime();
-      
+
       const text = customWish.trim() || "May your path be bright...";
       const w = window.innerWidth;
-      
+
       const lantern = document.createElement('div');
       lantern.className = 'sky-lantern';
       lantern.style.left = `${20 + Math.random() * (w - 80)}px`;
-      
+
       const drift = -150 + Math.random() * 300;
       lantern.style.setProperty('--drift', `${drift}px`);
-      
+
       lantern.title = `Lantern: ${text}`;
-      
+
       // Inject floating firefly embers HTML
       lantern.innerHTML = `
         <div class="sky-lantern-embers">
@@ -3700,7 +4130,7 @@
           <span class="ember"></span>
         </div>
       `;
-      
+
       lantern.onclick = (e) => {
         e.stopPropagation();
         const rect = lantern.getBoundingClientRect();
@@ -3709,9 +4139,9 @@
         lantern.remove();
         showWishDialog("Lantern Wish", text);
       };
-      
+
       document.body.appendChild(lantern);
-      
+
       setTimeout(() => {
         if (lantern.parentElement) lantern.remove();
       }, 15000);
@@ -3721,18 +4151,18 @@
     function renderWishesBoard() {
       const board = document.getElementById('board-container');
       board.innerHTML = '';
-      
+
       const customWishes = JSON.parse(localStorage.getItem('kavya_custom_wishes') || '[]');
       const allWishes = [...defaultWishes, ...customWishes];
-      
+
       allWishes.forEach((w, idx) => {
         const rotation = (idx % 2 === 0 ? 1 : -1) * (1.5 + (idx % 3) * 1.2);
-        
+
         const card = document.createElement('div');
         card.className = `board-card ${w.color}`;
         card.style.transform = `rotate(${rotation}deg)`;
         card.onclick = () => showWishDialog(w.sender, w.text);
-        
+
         card.innerHTML = `
           <p class="board-card-text">${w.text.length > 75 ? w.text.substring(0, 72) + '...' : w.text}</p>
           <span class="board-card-sender">— ${w.sender}</span>
@@ -3848,6 +4278,133 @@
     renderWishesBoard();
     tickCountdown();
     setInterval(tickCountdown, 1000);
+
+    // ----------------------------------------
+    // NEW SURPRISES LOGIC
+    // ----------------------------------------
+
+    // Secret Word Fireworks
+    let secretBuffer = "";
+    const SECRET_WORD = "kavya";
+    document.addEventListener("keydown", (e) => {
+      secretBuffer += e.key.toLowerCase();
+      if (secretBuffer.length > 5) secretBuffer = secretBuffer.slice(-5);
+      if (secretBuffer === SECRET_WORD) {
+        triggerFireworks();
+        secretBuffer = "";
+      }
+    });
+
+    // Fireworks Canvas Setup
+    const fwCanvas = document.createElement("canvas");
+    fwCanvas.id = "fireworks-canvas";
+    document.body.appendChild(fwCanvas);
+    const fwCtx = fwCanvas.getContext("2d");
+    let fwParticles = [];
+
+    function resizeFwCanvas() {
+      fwCanvas.width = window.innerWidth;
+      fwCanvas.height = window.innerHeight;
+    }
+    window.addEventListener("resize", resizeFwCanvas);
+    resizeFwCanvas();
+
+    function triggerFireworks() {
+      synth.init();
+      synth.playSparkle();
+      alert("✦ YOU FOUND THE SECRET! ✦ Happy Birthday Kavya!");
+      for (let i = 0; i < 150; i++) {
+        fwParticles.push({
+          x: fwCanvas.width / 2,
+          y: fwCanvas.height / 2,
+          vx: (Math.random() - 0.5) * 15,
+          vy: (Math.random() - 0.5) * 15,
+          color: `hsl(${Math.random() * 360}, 100%, 60%)`,
+          life: 1
+        });
+      }
+      animateFireworks();
+    }
+
+    function animateFireworks() {
+      fwCtx.clearRect(0, 0, fwCanvas.width, fwCanvas.height);
+      let alive = false;
+      fwParticles.forEach(p => {
+        if (p.life > 0) {
+          alive = true;
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.2; // gravity
+          p.life -= 0.01;
+          fwCtx.globalAlpha = p.life;
+          fwCtx.fillStyle = p.color;
+          fwCtx.beginPath();
+          fwCtx.arc(p.x, p.y, 3, 0, Math.PI * 2);
+          fwCtx.fill();
+        }
+      });
+      if (alive) requestAnimationFrame(animateFireworks);
+      else fwCtx.clearRect(0, 0, fwCanvas.width, fwCanvas.height);
+    }
+
+    // Star Lanterns
+    const lanternWishes = ["10 Years!", "Best Friend", "Keep Smiling", "Happy 24th!", "To Infinity", "Unbreakable", "Shining Bright"];
+    function releaseLantern(e) {
+      const sky = document.getElementById("lantern-sky");
+      const rect = sky.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+
+      const lantern = document.createElement("div");
+      lantern.className = "floating-lantern";
+      lantern.style.left = x + "px";
+      lantern.textContent = "✦ " + lanternWishes[Math.floor(Math.random() * lanternWishes.length)];
+
+      sky.appendChild(lantern);
+      synth.init();
+      synth.playSparkle();
+
+      setTimeout(() => { lantern.remove(); }, 6000);
+    }
+
+    // Time Capsule
+    function checkCapsuleCode() {
+      const input = document.getElementById("capsule-code");
+      if (input.value === "2016") {
+        document.getElementById("capsule-secret").style.display = "block";
+        input.style.border = "1px solid var(--gold)";
+        input.disabled = true;
+        synth.init();
+        synth.playSparkle();
+      }
+    }
+
+    // Magic 8-Ball
+    const orbAnswers = [
+      "Remember that class?",
+      "Our late night talks!",
+      "Exams stress...",
+      "Always side by side",
+      "You got this!",
+      "Forever friends",
+      "10 years went fast!"
+    ];
+    function shakeOrb() {
+      const orb = document.getElementById("magic-orb");
+      const text = document.getElementById("orb-answer");
+
+      orb.classList.remove("revealed");
+      orb.classList.add("shaking");
+
+      setTimeout(() => {
+        orb.classList.remove("shaking");
+        text.textContent = orbAnswers[Math.floor(Math.random() * orbAnswers.length)];
+        orb.classList.add("revealed");
+        synth.init();
+        synth.playSparkle();
+      }, 500);
+    }
+
   </script>
 </body>
+
 </html>
